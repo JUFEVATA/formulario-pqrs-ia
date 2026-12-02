@@ -1,0 +1,451 @@
+id,texto,area,grupo
+1,Me llegó la factura con un cobro que no reconozco.,Facturación,1
+2,Buenas tardes quiero solicitar la revisión técnica de las instalaciones de gas Espero pronta respuesta,Trámites,72
+3,"Buenas tardes, muy buena la nueva aplicación, ahora pago más fácil. Sigan así.",Felicitaciones,124
+4,"buenas noches, dejaron un hueco donde arreglaron la tubería y no lo taparon. quedo atenta a su respuesta.",Daños y fallas,53
+5,En la factura aparece un consumo que no corresponde a mi casa.,Facturación,7
+6,No puedo descargar la factura en la página para pagarla. Gracias.,Facturación,22
+7,"Hola, en la factura aparece un consumo que no corresponde a mi casa. Muchas gracias.",Facturación,7
+8,"Señores, quiero reconocer la buena actitud del personal de la oficina. Espero pronta respuesta.",Felicitaciones,144
+9,Cordial saludo. El asesor no sabia responder mis preguntas. Quedo atenta a su respuesta.,Atención al usuario,110
+10,"Buenas tardes, nos llega el agua con tierra desde que hicieron una obra.",Daños y fallas,54
+11,"Buenas noches, necesito saber el estado de la solicitud que radiqué la semana pasada.",Trámites,78
+12,Cordial saludo. Necesito una copia del contrato del servicio. Quedo atenta a su respuesta.,Trámites,66
+13,"hola, me resolvieron el problema en una sola llamada, muchas gracias.",Felicitaciones,128
+14,Cordial saludo. El valor de la factura de este mes está muy alto comparado con el anterior. Gracias.,Facturación,2
+15,"Hola, quedé muy contento con la visita de revisión del gas.",Felicitaciones,132
+16,Necesito saber el estado de la solicitud que radiqué la semana pasada. Quedo atenta a su respuesta.,Trámites,78
+17,Buenos dias como solicito la independizacion de los contadores de una casa de dos pisos,Trámites,80
+18,Cordial saludo. Quiero solicitar un medidor nuevo para un apartamento independiente. Espero pronta respuesta.,Trámites,69
+19,Me pidieron los mismos documentos tres veces. Quedo atenta a su respuesta.,Atención al usuario,99
+20,Necesito una constancia de que el servicio está a mi nombre para un arriendo. Gracias.,Trámites,90
+21,"Hola, quiero saber los horarios de las oficinas de atención. Quedo atento.",Trámites,89
+22,hay chispas en el cable que llega a la casa. gracias.,Daños y fallas,47
+23,"Hola, agradezco que hayan devuelto el dinero tan rápido.",Felicitaciones,140
+24,"Señores, el subsidio no aparece aplicado en la factura. Quedo atenta a su respuesta.",Facturación,24
+25,Cordial saludo. El estrato que aparece en la factura no es el correcto.,Facturación,18
+26,"Buenas noches, hay una fuga de agua grande en la calle frente a mi casa. Necesitamos ayuda ya.",Daños y fallas,32
+27,Cordial saludo. El correo de respuesta llegó sin el documento que prometieron. Muy mala experiencia.,Atención al usuario,120
+28,Buen servicio todo quedo funcionando perfecto Quedo atento,Felicitaciones,138
+29,El cobro de alumbrado publico esta muy alto.,Facturación,21
+30,"buenas tardes, quiero suspender el servicio mientras la casa está desocupada. quedo atento.",Trámites,67
+31,"Buenos días, el cobro de alumbrado público está muy alto. Muchas gracias.",Facturación,21
+32,"señores, la factura llegó con la fecha de pago vencida.",Facturación,26
+33,hola el transformador de la cuadra explotó y nos quedamos sin energía es urgente,Daños y fallas,42
+34,El asesor de la línea telefónica me colgó la llamada. Exijo una respuesta.,Atención al usuario,92
+35,"Señores, cómo solicito la independización de los contadores de una casa de dos pisos. Quedo atenta a su respuesta.",Trámites,80
+36,Cordial saludo. La presión del agua es muy baja en el segundo piso desde hace una semana. Necesitamos ayuda ya.,Daños y fallas,41
+37,"Buenas tardes, quiero felicitar al técnico que vino hoy, fue muy amable y rápido.",Felicitaciones,121
+38,"Buenas tardes, quiero pagar la factura en cuotas. Espero pronta respuesta.",Facturación,17
+39,"buenas tardes, el código de pago de la factura no funciona en el banco. gracias.",Facturación,27
+40,Buenas tardes quiero que me devuelvan un dinero que pagué de más,Facturación,12
+41,"Buenas noches, el chat de la página no responde. Muy mala experiencia.",Atención al usuario,98
+42,cómo puedo acceder al subsidio para el pago de servicios. quedo atenta a su respuesta.,Trámites,76
+43,Cordial saludo. La grabación de la línea no tiene opción para hablar con una persona. Quedo atento.,Atención al usuario,115
+44,"Buenos dias, agradezco que hayan devuelto el dinero tan rapido. Quedo atenta a su respuesta.",Felicitaciones,140
+45,"Hola, quiero registrar a mi esposa como persona autorizada en la cuenta. Gracias.",Trámites,82
+46,Cordial saludo. El técnico pidió dinero para hacer el arreglo más rápido. Espero pronta respuesta.,Atención al usuario,113
+47,"Buenas tardes, me cobraron una visita técnica que nunca se hizo. Quedo atento.",Facturación,25
+48,"Me encantó que la factura llegue al correo, es muy práctico. Espero pronta respuesta.",Felicitaciones,145
+49,cordial saludo. el chat de la página funcionó muy bien y me ayudaron enseguida. quedo atenta a su respuesta.,Felicitaciones,136
+50,"Buenas tardes, el técnico que vino fue grosero y no quiso explicar nada. Espero pronta respuesta.",Atención al usuario,93
+51,Me estan cobrando un servicio que no tengo contratado. Muchas gracias.,Facturación,10
+52,Quiero solicitar un medidor nuevo para un apartamento independiente. Quedo atenta a su respuesta.,Trámites,69
+53,Me facturaron un consumo estimado y no la lectura real.,Facturación,19
+54,me cambiaron la cita sin avisarme. exijo una respuesta.,Atención al usuario,111
+55,Buenos días el asesor no sabía responder mis preguntas Gracias,Atención al usuario,110
+56,Cordial saludo. La línea de atención siempre está ocupada y no puedo comunicarme.,Atención al usuario,97
+57,Cordial saludo. El pago que hice por la app no se refleja en mi cuenta.,Facturación,11
+58,"Señores, no entiendo por qué subió tanto la tarifa este mes. Quedo atenta a su respuesta.",Facturación,14
+59,Cordial saludo. El contratista entró a la casa sin identificarse. Muchas gracias.,Atención al usuario,105
+60,señores dónde descargo el formato para solicitar la conexión al alcantarillado muchas gracias,Trámites,88
+61,"Buen servicio, todo quedó funcionando perfecto. Quedo atento.",Felicitaciones,138
+62,Buenas noches se cortó el servicio de agua sin aviso previo,Daños y fallas,46
+63,Buenas tardes no me ha llegado la factura y ya se venció la fecha de pago Muchas gracias,Facturación,5
+64,"Buenos días, el chat de la página no responde. Espero pronta respuesta.",Atención al usuario,98
+65,"Buenos días, me cobran una deuda de un inquilino anterior. Espero pronta respuesta.",Facturación,28
+66,Necesito saber el estado de la solicitud que radiqué la semana pasada. Espero pronta respuesta.,Trámites,78
+67,"Buenas tardes, la energía sube y baja y se me dañó la nevera. Por favor envíen a alguien.",Daños y fallas,38
+68,"buenos días, me tuvieron más de una hora esperando en la oficina y no me atendieron. exijo una respuesta.",Atención al usuario,91
+69,Hice un abono y no aparece descontado del total. Muchas gracias.,Facturación,20
+70,El técnico dejó la casa sucia después de la revisión. Muchas gracias.,Atención al usuario,101
+71,"Buenos días, el medidor de gas hace un ruido extraño.",Daños y fallas,58
+72,"buenos días, la grabación de la línea no tiene opción para hablar con una persona.",Atención al usuario,115
+73,"cordial saludo. la atencion por whatsapp es muy rapida, felicitaciones. gracias.",Felicitaciones,148
+74,"Buenas noches, agradezco la paciencia del asesor de la línea telefónica. Quedo atento.",Felicitaciones,125
+75,"hola, el equipo que reparó la tubería hizo un trabajo impecable. gracias.",Felicitaciones,126
+76,La tapa de la alcantarilla está rota y un carro casi se cae. Es urgente.,Daños y fallas,45
+77,"Buenas noches, necesito el numero de contrato para un tramite en el banco. Espero pronta respuesta.",Trámites,81
+78,Me descontaron el débito automático dos veces del banco. Gracias.,Facturación,23
+79,"Buenas noches, quiero inscribirme en el programa de financiación para cambiar la nevera. Quedo atenta a su respuesta.",Trámites,84
+80,"hola, me encantó que la factura llegue al correo, es muy práctico. gracias.",Felicitaciones,145
+81,"Buenas noches, cómo se solicita un aumento de carga para un local comercial.",Trámites,83
+82,"señores, se fue la luz en el sector hace más de cuatro horas. es urgente.",Daños y fallas,33
+83,Gracias por la orientación para el cambio de titular. Quedo atento.,Felicitaciones,143
+84,"hola, se fue la luz en el sector hace más de cuatro horas. por favor envíen a alguien.",Daños y fallas,33
+85,cordial saludo. como se solicita un aumento de carga para un local comercial. gracias.,Trámites,83
+86,"Señores, el estrato que aparece en la factura no es el correcto. Gracias.",Facturación,18
+87,"Buenas tardes, se rompió un tubo debajo del andén y el agua corre por la calle. Espero pronta respuesta.",Daños y fallas,43
+88,No puedo descargar la factura en la página para pagarla. Quedo atenta a su respuesta.,Facturación,22
+89,"Buenas noches, me trataron mal cuando fui a preguntar por mi caso.",Atención al usuario,106
+90,"Hola, quiero solicitar la instalación del servicio de gas en mi casa nueva.",Trámites,63
+91,"Señores, el alumbrado público de la cuadra está apagado hace días.",Daños y fallas,44
+92,"La atención por WhatsApp es muy rápida, felicitaciones. Mil gracias.",Felicitaciones,148
+93,"buenos días, la energía sube y baja y se me dañó la nevera. quedo atento.",Daños y fallas,38
+94,"Hola, me hicieron ir tres veces a la oficina para el mismo trámite. Muy mala experiencia.",Atención al usuario,112
+95,"Buenos días, el pago que hice por la app no se refleja en mi cuenta.",Facturación,11
+96,"Señores, el técnico explicó todo con mucha claridad. Espero pronta respuesta.",Felicitaciones,130
+97,"Señores, hay olor a gas cerca del contador. Por favor envíen a alguien.",Daños y fallas,40
+98,"Señores, quedé muy contento con la visita de revisión del gas. Quedo atenta a su respuesta.",Felicitaciones,132
+99,Cordial saludo. Hay un cable caído en la acera y es peligroso para los niños. Gracias.,Daños y fallas,36
+100,"Hola, pagué la factura y todavía aparece como pendiente.",Facturación,4
+101,"Buenas tardes, excelente trabajo del equipo de emergencias anoche. Espero pronta respuesta.",Felicitaciones,149
+102,Cordial saludo. La lámpara del poste está prendida de día y apagada de noche. Muchas gracias.,Daños y fallas,59
+103,Quiero solicitar la instalación del servicio de gas en mi casa nueva. Espero pronta respuesta.,Trámites,63
+104,Buenos dias quiero solicitar la revision tecnica de las instalaciones de gas,Trámites,72
+105,Buenas noches reconozco el buen trabajo de la cuadrilla que vino el domingo,Felicitaciones,134
+106,cordial saludo. cerraron el caso sin solucionar el problema. exijo una respuesta.,Atención al usuario,107
+107,"Señores, el agua está saliendo turbia y con mal olor. Quedo atenta a su respuesta.",Daños y fallas,35
+108,Me cobraron intereses de mora pero pagué a tiempo. Muchas gracias.,Facturación,8
+109,"Buenas noches, necesito el número de contrato para un trámite en el banco. Muchas gracias.",Trámites,81
+110,Me tuvieron más de una hora esperando en la oficina y no me atendieron. Muchas gracias.,Atención al usuario,91
+111,"El servicio ha mejorado mucho este año, gracias.",Felicitaciones,150
+112,Cordial saludo. No me dejaron entrar a la oficina con mi hijo. Esto no puede seguir así.,Atención al usuario,114
+113,Quiero solicitar la reconexión del servicio porque ya pagué. Quedo atento.,Trámites,87
+114,Cordial saludo. No hay atención preferencial para adultos mayores en la oficina. Esto no puede seguir así.,Atención al usuario,102
+115,"Buenas noches, necesito un certificado de que estoy a paz y salvo. Quedo atenta a su respuesta.",Trámites,62
+116,Buenas noches cómo hago para trasladar el servicio a otra dirección,Trámites,64
+117,"Buenas noches, la funcionaria fue muy amable con mi mamá que es adulta mayor. Mil gracias.",Felicitaciones,137
+118,"Buenos dias, quiero pagar la factura en cuotas.",Facturación,17
+119,"Señores, el turno virtual no sirve y tuve que hacer fila de todas formas. Esto no puede seguir así.",Atención al usuario,109
+120,"Hola, quiero inscribirme en el programa de financiación para cambiar la nevera. Muchas gracias.",Trámites,84
+121,"Hola, felicitaciones por las charlas de ahorro de energía en el barrio. Gracias.",Felicitaciones,139
+122,Gracias por responder tan claro mi reclamo.,Felicitaciones,147
+123,La oficina estaba cerrada en horario de atención. Gracias.,Atención al usuario,119
+124,"Señores, cómo hago para inscribir el débito automático. Espero pronta respuesta.",Trámites,73
+125,"Buenos días, el contratista entró a la casa sin identificarse.",Atención al usuario,105
+126,Buenas noches quiero que me devuelvan un dinero que pague de mas,Facturación,12
+127,"Hola, no me ha llegado la factura y ya se venció la fecha de pago. Muchas gracias.",Facturación,5
+128,"Señores, el servicio ha mejorado mucho este año, gracias.",Felicitaciones,150
+129,me trataron mal cuando fui a preguntar por mi caso. muy mala experiencia.,Atención al usuario,106
+130,Muy organizada la atención por turnos virtuales. Quedo atento.,Felicitaciones,142
+131,"Buenas noches, hay una fuga de agua grande en la calle frente a mi casa. Gracias.",Daños y fallas,32
+132,"buenas noches, la luz se va todas las noches a la misma hora. espero pronta respuesta.",Daños y fallas,49
+133,me hicieron ir tres veces a la oficina para el mismo trámite.,Atención al usuario,112
+134,"señores, me encantó que la factura llegue al correo, es muy práctico. quedo atenta a su respuesta.",Felicitaciones,145
+135,"Señores, quiero solicitar la reconexión del servicio porque ya pagué. Quedo atenta a su respuesta.",Trámites,87
+136,"Buenas noches, la respuesta llego antes de lo esperado, muy bien. Mil gracias.",Felicitaciones,133
+137,señores el equipo que reparó la tubería hizo un trabajo impecable sigan así,Felicitaciones,126
+138,Me llegó la factura con un cobro que no reconozco. Muchas gracias.,Facturación,1
+139,Cordial saludo. Un poste quedó inclinado después de la tormenta y los cables están muy bajos.,Daños y fallas,34
+140,El asesor no sabía responder mis preguntas. Esto no puede seguir así.,Atención al usuario,110
+141,"Cordial saludo. Gracias por el programa de financiación, me ayudó mucho. Quedo atento.",Felicitaciones,131
+142,"Buenos días, reconozco el buen trabajo de la cuadrilla que vino el domingo. Mil gracias.",Felicitaciones,134
+143,Me cobraron dos veces el mismo mes.,Facturación,3
+144,"buenos días, un poste quedó inclinado después de la tormenta y los cables están muy bajos. quedo atento.",Daños y fallas,34
+145,"Buenas tardes, qué documentos necesito para pedir una nueva conexión de energía.",Trámites,71
+146,"buenas tardes, la luz se va todas las noches a la misma hora. quedo atenta a su respuesta.",Daños y fallas,49
+147,"Buenas noches, el arreglo de la vía después de la obra quedó muy bien. Sigan así.",Felicitaciones,146
+148,Cordial saludo. El agua está saliendo turbia y con mal olor. Quedo atenta a su respuesta.,Daños y fallas,35
+149,"hola, hice un abono y no aparece descontado del total. muchas gracias.",Facturación,20
+150,"Hola, quiero solicitar la revisión del estrato de mi vivienda. Gracias.",Trámites,65
+151,El medidor de agua está goteando,Daños y fallas,37
+152,El asesor de la línea telefónica me colgó la llamada. Muchas gracias.,Atención al usuario,92
+153,"Hola, qué documentos necesito para pedir una nueva conexión de energía. Quedo atenta a su respuesta.",Trámites,71
+154,Cordial saludo. El chat de la página funcionó muy bien y me ayudaron enseguida. Muchas gracias.,Felicitaciones,136
+155,"Buenas noches, la respuesta que me enviaron no tiene nada que ver con lo que pregunté. Muy mala experiencia.",Atención al usuario,104
+156,"Señores, el funcionario se burló de mi pregunta. Exijo una respuesta.",Atención al usuario,117
+157,"Buenas tardes, cómo solicito la independización de los contadores de una casa de dos pisos. Quedo atento.",Trámites,80
+158,"hola, el cobro de alumbrado público está muy alto. quedo atenta a su respuesta.",Facturación,21
+159,"Buenas tardes, necesito el número de contrato para un trámite en el banco. Quedo atenta a su respuesta.",Trámites,81
+160,"Señores, la grabación de la línea no tiene opción para hablar con una persona. Quedo atento.",Atención al usuario,115
+161,"Hola, cómo hago para trasladar el servicio a otra dirección. Muchas gracias.",Trámites,64
+162,"Hola, el valor de la factura de este mes está muy alto comparado con el anterior. Quedo atenta a su respuesta.",Facturación,2
+163,"Buenas noches, quiero saber cómo cambiar el titular del servicio a mi nombre. Gracias.",Trámites,61
+164,Cordial saludo. Necesito un certificado de consumo de los últimos seis meses. Quedo atento.,Trámites,74
+165,"hola, la factura llegó con la fecha de pago vencida.",Facturación,26
+166,"Señores, quiero un acuerdo de pago porque no puedo pagar todo el saldo.",Facturación,6
+167,"Buenos días, me cobran una deuda de un inquilino anterior.",Facturación,28
+168,El alcantarillado está tapado y se está rebosando en la calle Muchas gracias,Daños y fallas,39
+169,La energia sube y baja y se me dano la nevera Gracias,Daños y fallas,38
+170,"Buenas noches, la lectura del medidor que aparece en la factura está mal.",Facturación,9
+171,La presión del agua es muy baja en el segundo piso desde hace una semana. Espero pronta respuesta.,Daños y fallas,41
+172,"Señores, en todo el edificio no hay agua caliente porque no llega el gas.",Daños y fallas,60
+173,"Señores, necesito un certificado de que estoy a paz y salvo. Espero pronta respuesta.",Trámites,62
+174,"Hola, la tapa de la alcantarilla está rota y un carro casi se cae.",Daños y fallas,45
+175,"Senores, no me dejaron entrar a la oficina con mi hijo. Muchas gracias.",Atención al usuario,114
+176,Buenos días excelente atención en la oficina del centro Sigan así,Felicitaciones,129
+177,"Buenas noches, el consumo de energia se triplico y en la casa no ha cambiado nada. Espero pronta respuesta.",Facturación,30
+178,"Señores, el código de pago de la factura no funciona en el banco. Muchas gracias.",Facturación,27
+179,"buenas tardes, el consumo de energia se triplico y en la casa no ha cambiado nada. quedo atenta a su respuesta.",Facturación,30
+180,"Buenas noches, me llegó la factura de otra persona a mi dirección.",Facturación,13
+181,"hola, me están cobrando un servicio que no tengo contratado.",Facturación,10
+182,"Buenas tardes, quiero reconocer la buena actitud del personal de la oficina. Mil gracias.",Felicitaciones,144
+183,Quiero reconocer la buena actitud del personal de la oficina. Sigan así.,Felicitaciones,144
+184,"Señores, la factura llegó con la fecha de pago vencida. Quedo atento.",Facturación,26
+185,"Buenos días, la lectura del medidor que aparece en la factura está mal. Espero pronta respuesta.",Facturación,9
+186,Quiero solicitar la reconexión del servicio porque ya pagué. Espero pronta respuesta.,Trámites,87
+187,me cambiaron la cita sin avisarme. espero pronta respuesta.,Atención al usuario,111
+188,"Señores, el consumo de energía se triplicó y en la casa no ha cambiado nada.",Facturación,30
+189,"Buenas tardes, la respuesta llegó antes de lo esperado, muy bien. Quedo atento.",Felicitaciones,133
+190,"Gracias por el programa de financiación, me ayudó mucho. Sigan así.",Felicitaciones,131
+191,"Cordial saludo. Quiero felicitar al técnico que vino hoy, fue muy amable y rápido. Gracias.",Felicitaciones,121
+192,Cordial saludo. El contador de energia esta quemado. Muchas gracias.,Daños y fallas,51
+193,"Buenas noches, dónde descargo el formato para solicitar la conexión al alcantarillado. Quedo atento.",Trámites,88
+194,"La respuesta llegó antes de lo esperado, muy bien. Mil gracias.",Felicitaciones,133
+195,"Buenas noches, el tecnico dejo la casa sucia despues de la revision.",Atención al usuario,101
+196,"buenas noches, la funcionaria fue muy amable con mi mamá que es adulta mayor. muchas gracias.",Felicitaciones,137
+197,"Buenos días, el arreglo de la vía después de la obra quedó muy bien. Mil gracias.",Felicitaciones,146
+198,Quiero solicitar un medidor nuevo para un apartamento independiente. Muchas gracias.,Trámites,69
+199,"Hola, un árbol cayó sobre las redes eléctricas. Es urgente.",Daños y fallas,50
+200,la lámpara del poste está prendida de día y apagada de noche. necesitamos ayuda ya.,Daños y fallas,59
+201,"hola, un árbol cayó sobre las redes eléctricas. gracias.",Daños y fallas,50
+202,Cordial saludo. El agua llega con mucho cloro y huele raro. Espero pronta respuesta.,Daños y fallas,48
+203,Hola la tapa de la alcantarilla esta rota y un carro casi se cae,Daños y fallas,45
+204,buenos días cómo hago para trasladar el servicio a otra dirección muchas gracias,Trámites,64
+205,"Buenas tardes, el alumbrado público de la cuadra está apagado hace días. Quedo atento.",Daños y fallas,44
+206,Me facturaron un consumo estimado y no la lectura real. Espero pronta respuesta.,Facturación,19
+207,Buenos días me descontaron el débito automático dos veces del banco Quedo atenta a su respuesta,Facturación,23
+208,"Buenas tardes, la lectura del medidor que aparece en la factura está mal.",Facturación,9
+209,"Señores, la oficina estaba cerrada en horario de atención. Gracias.",Atención al usuario,119
+210,Cordial saludo. Quiero agendar una cita en la oficina de atencion. Quedo atenta a su respuesta.,Trámites,77
+211,Hola el medidor de agua esta goteando Quedo atenta a su respuesta,Daños y fallas,37
+212,"buenas tardes, llevo tres semanas esperando respuesta a mi solicitud y nadie me contesta. muy mala experiencia.",Atención al usuario,94
+213,"Hola, quiero saber por qué me cobran un valor de financiación. Gracias.",Facturación,29
+214,"buenos días, el asesor de la línea telefónica me colgó la llamada. gracias.",Atención al usuario,92
+215,"hola, me prometieron que me llamaban y nunca lo hicieron. muchas gracias.",Atención al usuario,103
+216,Cómo hago para inscribir el débito automático. Muchas gracias.,Trámites,73
+217,"Señores, el medidor de gas hace un ruido extraño.",Daños y fallas,58
+218,Felicito a la empresa por avisar con tiempo el corte programado.,Felicitaciones,127
+219,"Buenas noches, la luz se va todas las noches a la misma hora.",Daños y fallas,49
+220,"senores, pague la factura y todavia aparece como pendiente. espero pronta respuesta.",Facturación,4
+221,"Buenas noches, dejaron un hueco donde arreglaron la tubería y no lo taparon. Por favor envíen a alguien.",Daños y fallas,53
+222,"Buenas noches, se cayó un cable de energía sobre el techo de la casa. Gracias.",Daños y fallas,56
+223,"Señores, la asesora de la oficina me atendió excelente. Mil gracias.",Felicitaciones,123
+224,"Señores, en la oficina me dieron información diferente a la de la línea telefónica. Exijo una respuesta.",Atención al usuario,95
+225,Cordial saludo. Me pidieron los mismos documentos tres veces. Gracias.,Atención al usuario,99
+226,"Buenas tardes, gracias por arreglar tan rápido el daño del barrio. Quedo atenta a su respuesta.",Felicitaciones,122
+227,No puedo descargar la factura en la página para pagarla.,Facturación,22
+228,"Buen servicio, todo quedó funcionando perfecto.",Felicitaciones,138
+229,"Buenos días, reconozco el buen trabajo de la cuadrilla que vino el domingo. Muchas gracias.",Felicitaciones,134
+230,"el servicio ha mejorado mucho este año, gracias. gracias.",Felicitaciones,150
+231,"Hola, llevo tres semanas esperando respuesta a mi solicitud y nadie me contesta. Quedo atenta a su respuesta.",Atención al usuario,94
+232,"buenas noches, el contador de energía está quemado. espero pronta respuesta.",Daños y fallas,51
+233,Cordial saludo. Agradezco la paciencia del asesor de la línea telefónica. Muchas gracias.,Felicitaciones,125
+234,"Buenas noches, necesito actualizar mi número de celular y correo.",Trámites,70
+235,"Señores, felicitaciones por las charlas de ahorro de energía en el barrio.",Felicitaciones,139
+236,en todo el edificio no hay agua caliente porque no llega el gas por favor envíen a alguien,Daños y fallas,60
+237,"buenos días, necesito una constancia de que el servicio está a mi nombre para un arriendo. gracias.",Trámites,90
+238,"buenos días, necesito un paz y salvo para vender el apartamento.",Trámites,85
+239,"Buenas noches, pagué la factura y todavía aparece como pendiente. Muchas gracias.",Facturación,4
+240,Buenos días el técnico explicó todo con mucha claridad Gracias,Felicitaciones,130
+241,"Señores, la aplicación no me deja radicar y en la oficina me mandan a usar la aplicación.",Atención al usuario,108
+242,"Buenos días, muchas gracias por instalar el alumbrado en el parque. Gracias.",Felicitaciones,135
+243,Cordial saludo La respuesta que me enviaron no tiene nada que ver con lo que pregunté Espero pronta respuesta,Atención al usuario,104
+244,"Buenos días, quiero que me conecten el servicio de energía prepago. Gracias.",Trámites,79
+245,"Hola, necesito una constancia de que el servicio está a mi nombre para un arriendo. Muchas gracias.",Trámites,90
+246,señores cómo actualizo la dirección de envío de la factura espero pronta respuesta,Trámites,86
+247,"Buenas noches, se cortó el servicio de agua sin aviso previo.",Daños y fallas,46
+248,Buenas noches me tuvieron mas de una hora esperando en la oficina y no me atendieron Quedo atento,Atención al usuario,91
+249,"Hola, quiero saber los horarios de las oficinas de atención. Muchas gracias.",Trámites,89
+250,cordial saludo. la presión del agua es muy baja en el segundo piso desde hace una semana. muchas gracias.,Daños y fallas,41
+251,"señores, agendé una visita y el técnico nunca llegó. gracias.",Atención al usuario,96
+252,"Buenas tardes, el alcantarillado está tapado y se está rebosando en la calle.",Daños y fallas,39
+253,Buenas tardes en la factura aparece un consumo que no corresponde a mi casa,Facturación,7
+254,"Buenas tardes, se fue la luz en el sector hace más de cuatro horas. Espero pronta respuesta.",Daños y fallas,33
+255,Me pidieron los mismos documentos tres veces. Exijo una respuesta.,Atención al usuario,99
+256,"Buenas noches, como hago para inscribir el debito automatico. Muchas gracias.",Trámites,73
+257,"Quiero felicitar al técnico que vino hoy, fue muy amable y rápido.",Felicitaciones,121
+258,"Buenas noches, el alumbrado público de la cuadra está apagado hace días. Espero pronta respuesta.",Daños y fallas,44
+259,Cordial saludo. Agradezco que hayan devuelto el dinero tan rápido. Mil gracias.,Felicitaciones,140
+260,"Buenas tardes, la persona de la ventanilla no quiso recibir mi carta.",Atención al usuario,100
+261,Cerraron el caso sin solucionar el problema. Gracias.,Atención al usuario,107
+262,"Buenas noches, cómo actualizo la dirección de envío de la factura. Quedo atento.",Trámites,86
+263,"Señores, necesito actualizar mi número de celular y correo.",Trámites,70
+264,"Buenas tardes, quiero que me devuelvan un dinero que pague de mas. Espero pronta respuesta.",Facturación,12
+265,"Buenas tardes, llevo tres semanas esperando respuesta a mi solicitud y nadie me contesta. Muchas gracias.",Atención al usuario,94
+266,Cordial saludo. Quiero cancelar definitivamente el servicio porque vendi la casa.,Trámites,75
+267,"Señores, hay un cable caído en la acera y es peligroso para los niños. Quedo atento.",Daños y fallas,36
+268,Quiero que me conecten el servicio de energía prepago.,Trámites,79
+269,No me dejaron entrar a la oficina con mi hijo. Muchas gracias.,Atención al usuario,114
+270,Desde ayer estamos sin agua en todo el barrio.,Daños y fallas,31
+271,Buenas noches llevo un mes con un radicado abierto y no me dan razón Quedo atento,Atención al usuario,116
+272,"Señores, hice un abono y no aparece descontado del total.",Facturación,20
+273,"Buenas tardes, quiero solicitar la instalación del servicio de gas en mi casa nueva. Espero pronta respuesta.",Trámites,63
+274,Cordial saludo. Cómo me inscribo para recibir la factura por correo electrónico. Quedo atento.,Trámites,68
+275,Buenos días gracias por responder tan claro mi reclamo,Felicitaciones,147
+276,"Hola, muchas gracias por instalar el alumbrado en el parque.",Felicitaciones,135
+277,"Buenos días, me hicieron ir tres veces a la oficina para el mismo trámite. Gracias.",Atención al usuario,112
+278,El turno virtual no sirve y tuve que hacer fila de todas formas.,Atención al usuario,109
+279,"Buenas tardes, gracias por la orientación para el cambio de titular. Sigan así.",Felicitaciones,143
+280,"Buenas tardes, me cambiaron la cita sin avisarme. Muchas gracias.",Atención al usuario,111
+281,"Buenas noches, hay un escape en la tubería de gas de la cocina. Espero pronta respuesta.",Daños y fallas,55
+282,Gracias por el programa de financiación me ayudó mucho Espero pronta respuesta,Felicitaciones,131
+283,"Buenas noches, desde ayer estamos sin agua en todo el barrio.",Daños y fallas,31
+284,"Buenas tardes, nos llega el agua con tierra desde que hicieron una obra. Gracias.",Daños y fallas,54
+285,Quiero registrar a mi esposa como persona autorizada en la cuenta.,Trámites,82
+286,Buenas tardes el agua está saliendo turbia y con mal olor Por favor envíen a alguien,Daños y fallas,35
+287,"Buenos días, hay un escape en la tubería de gas de la cocina.",Daños y fallas,55
+288,me prometieron que me llamaban y nunca lo hicieron. quedo atenta a su respuesta.,Atención al usuario,103
+289,La persona de la ventanilla no quiso recibir mi carta. Muchas gracias.,Atención al usuario,100
+290,"Buenas noches, llevo un mes con un radicado abierto y no me dan razón. Muy mala experiencia.",Atención al usuario,116
+291,"Buenas noches, el medidor de gas hace un ruido extraño.",Daños y fallas,58
+292,"Hola, cómo puedo acceder al subsidio para el pago de servicios. Gracias.",Trámites,76
+293,"Buenas tardes, el servicio de energía no ha vuelto después del corte programado. Necesitamos ayuda ya.",Daños y fallas,57
+294,"Buenas noches, la aplicación no me deja radicar y en la oficina me mandan a usar la aplicación.",Atención al usuario,108
+295,"Señores, el servicio de energía no ha vuelto después del corte programado. Por favor envíen a alguien.",Daños y fallas,57
+296,"Hola, como me inscribo para recibir la factura por correo electronico. Muchas gracias.",Trámites,68
+297,"Buenas tardes, el valor de la factura de este mes está muy alto comparado con el anterior. Muchas gracias.",Facturación,2
+298,cordial saludo. despues del aguacero se inundo la calle porque el desague no funciona. es urgente.,Daños y fallas,52
+299,El subsidio no aparece aplicado en la factura. Quedo atenta a su respuesta.,Facturación,24
+300,"Hola, el correo de respuesta llegó sin el documento que prometieron. Esto no puede seguir así.",Atención al usuario,120
+301,"Buenos dias, quiero que me conecten el servicio de energia prepago. Muchas gracias.",Trámites,79
+302,Un poste quedo inclinado despues de la tormenta y los cables estan muy bajos. Necesitamos ayuda ya.,Daños y fallas,34
+303,Necesito un paz y salvo para vender el apartamento. Espero pronta respuesta.,Trámites,85
+304,"hola, muy buena la nueva aplicación, ahora pago más fácil. espero pronta respuesta.",Felicitaciones,124
+305,"Señores, se rompió un tubo debajo del andén y el agua corre por la calle. Quedo atenta a su respuesta.",Daños y fallas,43
+306,"Hola, me respondieron con un mensaje automatico que no resuelve nada. Muy mala experiencia.",Atención al usuario,118
+307,"Hola, los técnicos llegaron puntuales y fueron muy respetuosos. Gracias.",Felicitaciones,141
+308,"Señores, cómo se solicita un aumento de carga para un local comercial.",Trámites,83
+309,Cordial saludo. Los técnicos llegaron puntuales y fueron muy respetuosos. Mil gracias.,Felicitaciones,141
+310,cordial saludo. quiero solicitar la revision tecnica de las instalaciones de gas. espero pronta respuesta.,Trámites,72
+311,"Buenas tardes, el agua llega con mucho cloro y huele raro. Gracias.",Daños y fallas,48
+312,"Buenas noches, quiero cancelar definitivamente el servicio porque vendi la casa. Quedo atento.",Trámites,75
+313,"Señores, quiero saber por qué me cobran un valor de financiación. Quedo atento.",Facturación,29
+314,"Hola, el pago que hice por la app no se refleja en mi cuenta. Quedo atento.",Facturación,11
+315,"Señores, me cobraron una visita técnica que nunca se hizo. Gracias.",Facturación,25
+316,"Buenos dias, necesito un paz y salvo para vender el apartamento. Quedo atenta a su respuesta.",Trámites,85
+317,"Buenas tardes, cerraron el caso sin solucionar el problema. Muy mala experiencia.",Atención al usuario,107
+318,Después del aguacero se inundó la calle porque el desagüe no funciona. Gracias.,Daños y fallas,52
+319,"Hola, la asesora de la oficina me atendió excelente.",Felicitaciones,123
+320,"Buenos días, la funcionaria fue muy amable con mi mamá que es adulta mayor. Quedo atento.",Felicitaciones,137
+321,"Buenos días, la aplicación no me deja radicar y en la oficina me mandan a usar la aplicación. Gracias.",Atención al usuario,108
+322,"buenos días, el chat de la página funcionó muy bien y me ayudaron enseguida. muchas gracias.",Felicitaciones,136
+323,"buenos días, quiero saber por qué me cobran un valor de financiación. muchas gracias.",Facturación,29
+324,"Señores, quiero saber los horarios de las oficinas de atención.",Trámites,89
+325,Buenas tardes el chat de la página no responde Quedo atenta a su respuesta,Atención al usuario,98
+326,Cordial saludo. El transformador de la cuadra explotó y nos quedamos sin energía. Por favor envíen a alguien.,Daños y fallas,42
+327,"Señores, agendé una visita y el técnico nunca llegó.",Atención al usuario,96
+328,"Hola, agradezco la paciencia del asesor de la línea telefónica.",Felicitaciones,125
+329,"Hola, quiero suspender el servicio mientras la casa está desocupada. Espero pronta respuesta.",Trámites,67
+330,"Buenas tardes, qué documentos necesito para pedir una nueva conexión de energía. Gracias.",Trámites,71
+331,"hola, un árbol cayó sobre las redes eléctricas. por favor envíen a alguien.",Daños y fallas,50
+332,Cordial saludo. Me cobraron dos veces el mismo mes.,Facturación,3
+333,"buenas noches, necesito una copia del contrato del servicio.",Trámites,66
+334,Cordial saludo. Se cayó un cable de energía sobre el techo de la casa. Por favor envíen a alguien.,Daños y fallas,56
+335,"Buenas noches, me prometieron que me llamaban y nunca lo hicieron. Esto no puede seguir así.",Atención al usuario,103
+336,"buenas noches, no hay atención preferencial para adultos mayores en la oficina. espero pronta respuesta.",Atención al usuario,102
+337,buenas noches la factura dice que debo dos meses y yo estoy al día,Facturación,16
+338,"Me resolvieron el problema en una sola llamada, muchas gracias. Quedo atenta a su respuesta.",Felicitaciones,128
+339,"Buenas tardes, quiero saber cómo cambiar el titular del servicio a mi nombre. Quedo atento.",Trámites,61
+340,"Buenas noches, la factura dice que debo dos meses y yo estoy al día. Gracias.",Facturación,16
+341,"Buenos días, no me ha llegado la factura y ya se venció la fecha de pago. Espero pronta respuesta.",Facturación,5
+342,Buenos días me respondieron con un mensaje automático que no resuelve nada Quedo atento,Atención al usuario,118
+343,Necesito actualizar mi número de celular y correo.,Trámites,70
+344,"buenas noches, donde descargo el formato para solicitar la conexion al alcantarillado. espero pronta respuesta.",Trámites,88
+345,en la oficina me dieron información diferente a la de la línea telefónica. espero pronta respuesta.,Atención al usuario,95
+346,Cordial saludo. Agende una visita y el tecnico nunca llego.,Atención al usuario,96
+347,"hola, quiero agendar una cita en la oficina de atención. gracias.",Trámites,77
+348,Necesito un certificado de consumo de los ultimos seis meses.,Trámites,74
+349,"Buenos días, felicito a la empresa por avisar con tiempo el corte programado. Quedo atenta a su respuesta.",Felicitaciones,127
+350,Me cobraron la reconexión aunque nunca me cortaron el servicio.,Facturación,15
+351,Cordial saludo. Me descontaron el débito automático dos veces del banco. Espero pronta respuesta.,Facturación,23
+352,El estrato que aparece en la factura no es el correcto.,Facturación,18
+353,"buenas noches, la atención por whatsapp es muy rápida, felicitaciones. sigan así.",Felicitaciones,148
+354,"Señores, el correo de respuesta llegó sin el documento que prometieron. Exijo una respuesta.",Atención al usuario,120
+355,"senores, como puedo acceder al subsidio para el pago de servicios. quedo atenta a su respuesta.",Trámites,76
+356,Dejaron un hueco donde arreglaron la tubería y no lo taparon Quedo atenta a su respuesta,Daños y fallas,53
+357,me llegó la factura con un cobro que no reconozco.,Facturación,1
+358,Cordial saludo. La factura dice que debo dos meses y yo estoy al día.,Facturación,16
+359,"Hola, me facturaron un consumo estimado y no la lectura real. Espero pronta respuesta.",Facturación,19
+360,Necesito un certificado de que estoy a paz y salvo.,Trámites,62
+361,"Buenas noches, hay un escape en la tuberia de gas de la cocina. Quedo atento.",Daños y fallas,55
+362,"buenas tardes, felicitaciones por las charlas de ahorro de energía en el barrio.",Felicitaciones,139
+363,"Buenas noches, la asesora de la oficina me atendió excelente. Mil gracias.",Felicitaciones,123
+364,Cordial saludo. El tecnico explico todo con mucha claridad. Quedo atenta a su respuesta.,Felicitaciones,130
+365,Señores muy organizada la atención por turnos virtuales,Felicitaciones,142
+366,El equipo que reparó la tubería hizo un trabajo impecable. Mil gracias.,Felicitaciones,126
+367,"Buenas tardes, el código de pago de la factura no funciona en el banco. Gracias.",Facturación,27
+368,"buenas noches, se corto el servicio de agua sin aviso previo. muchas gracias.",Daños y fallas,46
+369,Buenas noches me cobraron la reconexión aunque nunca me cortaron el servicio Quedo atento,Facturación,15
+370,"Buenas tardes, me llegó la factura de otra persona a mi dirección. Gracias.",Facturación,13
+371,gracias por arreglar tan rápido el daño del barrio. quedo atento.,Felicitaciones,122
+372,"Buenas noches, se rompio un tubo debajo del anden y el agua corre por la calle. Por favor envien a alguien.",Daños y fallas,43
+373,El contador de energía está quemado. Espero pronta respuesta.,Daños y fallas,51
+374,"Hola, me trataron mal cuando fui a preguntar por mi caso. Quedo atento.",Atención al usuario,106
+375,Me cobraron la reconexión aunque nunca me cortaron el servicio Quedo atento,Facturación,15
+376,"Señores, quiero solicitar la revisión del estrato de mi vivienda. Espero pronta respuesta.",Trámites,65
+377,"Hola, el técnico pidió dinero para hacer el arreglo más rápido. Quedo atento.",Atención al usuario,113
+378,Señores la persona de la ventanilla no quiso recibir mi carta Espero pronta respuesta,Atención al usuario,100
+379,El funcionario se burló de mi pregunta.,Atención al usuario,117
+380,"Buenos días, hay una fuga de agua grande en la calle frente a mi casa. Por favor envíen a alguien.",Daños y fallas,32
+381,"Señores, necesito un certificado de consumo de los últimos seis meses. Quedo atento.",Trámites,74
+382,"Buenas noches, quiero solicitar la revisión del estrato de mi vivienda. Quedo atenta a su respuesta.",Trámites,65
+383,"buenos días, en la oficina me dieron información diferente a la de la línea telefónica. quedo atenta a su respuesta.",Atención al usuario,95
+384,Cordial saludo. Quiero saber cómo cambiar el titular del servicio a mi nombre. Espero pronta respuesta.,Trámites,61
+385,"Hola, el alcantarillado está tapado y se está rebosando en la calle. Necesitamos ayuda ya.",Daños y fallas,39
+386,Quiero inscribirme en el programa de financiación para cambiar la nevera,Trámites,84
+387,"señores, quiero agendar una cita en la oficina de atención. muchas gracias.",Trámites,77
+388,"Buenas tardes, hay chispas en el cable que llega a la casa. Es urgente.",Daños y fallas,47
+389,"Buenas tardes, el turno virtual no sirve y tuve que hacer fila de todas formas. Gracias.",Atención al usuario,109
+390,"Buenas noches, quiero un acuerdo de pago porque no puedo pagar todo el saldo.",Facturación,6
+391,"Hola, se cayó un cable de energía sobre el techo de la casa.",Daños y fallas,56
+392,"Buenas tardes, muy organizada la atención por turnos virtuales.",Felicitaciones,142
+393,No hay atención preferencial para adultos mayores en la oficina. Muchas gracias.,Atención al usuario,102
+394,El contratista entró a la casa sin identificarse. Gracias.,Atención al usuario,105
+395,"Buenas tardes, quedé muy contento con la visita de revisión del gas. Quedo atento.",Felicitaciones,132
+396,"Buenas noches, la respuesta que me enviaron no tiene nada que ver con lo que pregunté.",Atención al usuario,104
+397,Cordial saludo. La lámpara del poste está prendida de día y apagada de noche.,Daños y fallas,59
+398,gracias por responder tan claro mi reclamo. mil gracias.,Felicitaciones,147
+399,"Señores, hay olor a gas cerca del contador.",Daños y fallas,40
+400,"Buenas tardes, quiero cancelar definitivamente el servicio porque vendí la casa. Quedo atento.",Trámites,75
+401,Quiero pagar la factura en cuotas. Muchas gracias.,Facturación,17
+402,Me estan cobrando un servicio que no tengo contratado. Espero pronta respuesta.,Facturación,10
+403,"Buenas tardes, en todo el edificio no hay agua caliente porque no llega el gas.",Daños y fallas,60
+404,"Me resolvieron el problema en una sola llamada, muchas gracias. Gracias.",Felicitaciones,128
+405,"Señores, cómo actualizo la dirección de envío de la factura. Quedo atenta a su respuesta.",Trámites,86
+406,No entiendo por qué subió tanto la tarifa este mes Muchas gracias,Facturación,14
+407,"Hola, muy buena la nueva aplicación, ahora pago más fácil. Quedo atento.",Felicitaciones,124
+408,Cordial saludo. Me respondieron con un mensaje automático que no resuelve nada. Muchas gracias.,Atención al usuario,118
+409,Muchas gracias por instalar el alumbrado en el parque.,Felicitaciones,135
+410,"buenas tardes, el subsidio no aparece aplicado en la factura. gracias.",Facturación,24
+411,"Buenas tardes, felicito a la empresa por avisar con tiempo el corte programado. Espero pronta respuesta.",Felicitaciones,127
+412,"Señores, excelente atención en la oficina del centro. Espero pronta respuesta.",Felicitaciones,129
+413,Necesito una copia del contrato del servicio. Gracias.,Trámites,66
+414,"Buenos dias, el servicio de energia no ha vuelto despues del corte programado. Por favor envien a alguien.",Daños y fallas,57
+415,"Buenas noches, el técnico que vino fue grosero y no quiso explicar nada. Muy mala experiencia.",Atención al usuario,93
+416,"Buenas noches, llevo un mes con un radicado abierto y no me dan razon. Espero pronta respuesta.",Atención al usuario,116
+417,"buenas tardes, quiero suspender el servicio mientras la casa está desocupada. muchas gracias.",Trámites,67
+418,Cordial saludo. Excelente trabajo del equipo de emergencias anoche.,Felicitaciones,149
+419,"Buenas tardes, el transformador de la cuadra explotó y nos quedamos sin energía. Muchas gracias.",Daños y fallas,42
+420,"Buenas tardes, el arreglo de la vía después de la obra quedó muy bien. Sigan así.",Felicitaciones,146
+421,"Hola, me cobran una deuda de un inquilino anterior. Muchas gracias.",Facturación,28
+422,"Buenas noches, después del aguacero se inundó la calle porque el desagüe no funciona.",Daños y fallas,52
+423,"Buenas noches, no entiendo por qué subió tanto la tarifa este mes.",Facturación,14
+424,"hola, cómo me inscribo para recibir la factura por correo electrónico. quedo atento.",Trámites,68
+425,"Buenas noches, gracias por la orientación para el cambio de titular. Quedo atento.",Felicitaciones,143
+426,Gracias por arreglar tan rápido el daño del barrio. Gracias.,Felicitaciones,122
+427,Cordial saludo. Los técnicos llegaron puntuales y fueron muy respetuosos. Gracias.,Felicitaciones,141
+428,"Buenos días, excelente atención en la oficina del centro. Mil gracias.",Felicitaciones,129
+429,"Hola, me cobraron una visita técnica que nunca se hizo. Gracias.",Facturación,25
+430,Buenas noches el técnico dejó la casa sucia después de la revisión Esto no puede seguir así,Atención al usuario,101
+431,Hay un cable caído en la acera y es peligroso para los niños Quedo atenta a su respuesta,Daños y fallas,36
+432,"hola, me cobraron dos veces el mismo mes. quedo atenta a su respuesta.",Facturación,3
+433,Hola nos llega el agua con tierra desde que hicieron una obra Por favor envíen a alguien,Daños y fallas,54
+434,"Buenas tardes, desde ayer estamos sin agua en todo el barrio. Quedo atenta a su respuesta.",Daños y fallas,31
+435,Quiero un acuerdo de pago porque no puedo pagar todo el saldo. Quedo atenta a su respuesta.,Facturación,6
+436,"Buenas noches, el técnico pidió dinero para hacer el arreglo más rápido. Exijo una respuesta.",Atención al usuario,113
+437,Buenos dias la linea de atencion siempre esta ocupada y no puedo comunicarme Esto no puede seguir asi,Atención al usuario,97
+438,"buenos días, el técnico que vino fue grosero y no quiso explicar nada. esto no puede seguir así.",Atención al usuario,93
+439,El agua llega con mucho cloro y huele raro Quedo atento,Daños y fallas,48
+440,cordial saludo. el funcionario se burlo de mi pregunta. muchas gracias.,Atención al usuario,117
+441,Me llegó la factura de otra persona a mi dirección. Muchas gracias.,Facturación,13
+442,Me cobraron intereses de mora pero pagué a tiempo. Quedo atento.,Facturación,8
+443,"Buenas tardes, hay chispas en el cable que llega a la casa.",Daños y fallas,47
+444,"Buenos días, quiero registrar a mi esposa como persona autorizada en la cuenta.",Trámites,82
+445,"Hola, la línea de atención siempre está ocupada y no puedo comunicarme. Quedo atento.",Atención al usuario,97
+446,"Buenos dias, la oficina estaba cerrada en horario de atencion. Muy mala experiencia.",Atención al usuario,119
+447,"Buenas tardes, excelente trabajo del equipo de emergencias anoche.",Felicitaciones,149
+448,El medidor de agua esta goteando. Muchas gracias.,Daños y fallas,37
+449,"Hola, hay olor a gas cerca del contador. Necesitamos ayuda ya.",Daños y fallas,40
+450,"Hola, me cobraron intereses de mora pero pague a tiempo. Quedo atenta a su respuesta.",Facturación,8
