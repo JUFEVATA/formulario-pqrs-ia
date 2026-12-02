@@ -1,7 +1,7 @@
 """Formulario de PQRS que clasifica cada solicitud con el modelo entrenado en las clases 5 y 6.
 
 Para publicarlo en Hugging Face Spaces:
-1. Crea un Space con el SDK de Gradio.
+1. Crea un Space con el SDK de Gradio y el hardware gratuito ZeroGPU.
 2. Sube este archivo y requirements.txt.
 3. Cambia MODEL_ID por el que imprimió el notebook (o créalo como variable del Space).
 """
@@ -10,6 +10,7 @@ import random
 from datetime import datetime
 
 import gradio as gr
+import spaces  # Necesario en hardware ZeroGPU
 from transformers import pipeline
 
 # Modelo publicado desde el notebook: "tu-usuario/pqrs-beto-clasificador"
@@ -36,6 +37,13 @@ ACCION_POR_AREA = {
 clasificador = pipeline("text-classification", model=MODEL_ID, top_k=None)
 
 
+# ZeroGPU exige al menos una función marcada con @spaces.GPU.
+# Aquí va la inferencia del modelo.
+@spaces.GPU(duration=20)
+def clasificar(texto: str):
+    return clasificador(texto)
+
+
 def calcular_urgencia(texto: str, area: str) -> str:
     if area == "Felicitaciones":
         return "Baja"
@@ -48,7 +56,7 @@ def procesar(nombre: str, solicitud: str):
     if len(solicitud) < 10:
         raise gr.Error("Escribe tu solicitud con al menos 10 caracteres.")
 
-    puntajes = clasificador(solicitud)[0]
+    puntajes = clasificar(solicitud)[0]
     probabilidades = {p["label"]: float(p["score"]) for p in puntajes}
     area, confianza = max(probabilidades.items(), key=lambda kv: kv[1])
     urgencia = calcular_urgencia(solicitud, area)

@@ -26,15 +26,14 @@ La app muestra el radicado y el área asignada a la persona. El equipo interno v
 | `pqrs_entrenamiento.csv` | 450 PQRS ficticias etiquetadas por área (dataset de adaptación) |
 | `app.py` | Formulario de PQRS hecho con Gradio, para Hugging Face Spaces |
 | `requirements.txt` | Librerías de la app |
-| `Guia_paso_a_paso_formulario_PQRS.pdf` | Guía completa paso a paso |
 
 ## Cómo usarlo
 
 1. **Entrenar (clases 5 y 6).** Abre el notebook en Colab con el botón de arriba, activa la GPU T4 y sube `pqrs_entrenamiento.csv` al panel de archivos. Ejecuta las celdas en orden.
 2. **Publicar el modelo.** En la sección 11 del notebook inicia sesión con un token **Write** de Hugging Face. El modelo queda en `tu-usuario/pqrs-beto-clasificador`.
-3. **Crear la app.** Crea un Space de Gradio (hardware *CPU basic*, gratis), sube `app.py` y `requirements.txt` y agrega la variable `MODEL_ID` con el nombre de tu modelo.
+3. **Crear la app.** Crea un Space de Gradio con el hardware gratuito **ZeroGPU**, sube `app.py` y `requirements.txt` y agrega la variable `MODEL_ID` con el nombre de tu modelo. El `app.py` ya trae la función `clasificar` marcada con `@spaces.GPU`, que ZeroGPU necesita.
 
-Los detalles, las preguntas para la clase y la solución de problemas frecuentes están en la guía en PDF.
+**Demo en vivo:** [huggingface.co/spaces/jufevata/formulario-pqrs](https://huggingface.co/spaces/jufevata/formulario-pqrs) · **Modelo:** [jufevata/pqrs-beto-clasificador](https://huggingface.co/jufevata/pqrs-beto-clasificador)
 
 ## Sobre los datos
 
